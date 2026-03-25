@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart – INTERFARM</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+  </head>
+
+  <body>
+    <!-- navbar -->
+      <nav>
+        <div class="nav-container">
+          <div class="logo">
+            <img href="index.html" src="/images/interfarm-black.png" alt="InterFarm" class="img-logo"/>
+          </div>
+          
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="add-product.html">Add Product</a></li>
+            <li><a href="orders.html">Orders</a></li>
+            <li>
+              <a href="cart.html" class="nav-cart-icon">
+                <i class="ri-shopping-bag-line"></i>  
+                <span class="cart-item-count"></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+    <div class="subsection">
+      <div class="subsection-container">
+        <h2 class="section-title">Your Cart</h2>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Cart table header -->
+      <div class="cart-header">
+        <span class="col-product">Product</span>
+        <span class="col-price">Price</span>
+        <span class="col-qty">Quantity</span>
+        <span class="col-total">Total</span>
+        <span class="col-remove">Remove</span>
+      </div>
+
+      <!-- Cart rows injected by cart.js -->
+      <div id="cartItemsContainer">
+        <p class="empty">Loading cart…</p>
+      </div>
+
+      <!-- Cart summary and Checkout -->
+      <div class="cart-summary">
+        <h3>Cart Total</h3>
+        <p>Subtotal <span id="cartSubtotal">€0.00</span></p>
+        <p>Delivery Fee <span>Free</span></p>
+        <p class="grand-total-row">
+          Grand Total <span id="cartGrandTotal">€0.00</span>
+        </p>
+        <button class="btn btn-success cart-checkout-btn" onclick="checkout()">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <div id="toast"></div>
+    <footer>&copy; 2026 INTERFARM. All rights reserved.</footer>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/cart.js"></script>
+  </body>
+</html>
